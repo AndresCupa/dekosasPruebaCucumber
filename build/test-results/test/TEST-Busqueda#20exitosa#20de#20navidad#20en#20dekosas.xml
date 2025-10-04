@@ -1,0 +1,13 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<testsuite name="Busqueda exitosa de navidad en dekosas" tests="1" skipped="0" failures="0" errors="0" timestamp="2021-12-06T23:12:24" hostname="DESKTOP-GRA3VD6" time="137.858">
+  <properties/>
+  <testcase name="Buscar en dekosas" classname="Busqueda exitosa de navidad en dekosas" time="137.858"/>
+  <system-out><![CDATA[]]></system-out>
+  <system-err><![CDATA[Starting ChromeDriver 96.0.4664.45 (76e4c1bb2ab4671b8beba3444e61c0f17584b2fc-refs/branch-heads/4664@{#947}) on port 48978
+Only local connections are allowed.
+Please see https://chromedriver.chromium.org/security-considerations for suggestions on keeping ChromeDriver safe.
+ChromeDriver was started successfully.
+dic 06, 2021 6:12:31 PM org.openqa.selenium.remote.ProtocolHandshake createSession
+INFORMACIÓN: Detected dialect: W3C
+]]></system-err>
+</testsuite>
